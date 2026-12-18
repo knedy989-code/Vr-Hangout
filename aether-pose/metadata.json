@@ -1,0 +1,6 @@
+{
+  "name": "Aether Pose",
+  "description": "Real-time MediaPipe pose tracking mapped 1-to-1 to a sculpted floating head and two articulated hands above a sunlit Three.js sky island.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
